@@ -24,10 +24,10 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,git,github,vscode&theme=dark" />
 </p>
 
-### 📊 GitHub Statistics
+### 📊 GitHub 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hervansyah-cv&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="[https://github-readme-stats.vercel.app/api?username=hervansyah-cv&show_icons=true&theme=tokyonight&hide_border=true](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_FRM0395TqD7eyHsermEjm0Gst9kJf999BvaXY-Kmw&s=10)" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hervansyah-cv&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
